@@ -139,17 +139,16 @@ html{
 
 --------------------------------------------------*/
 :root {
-  --primary-color: #008C95;
-	--primary-color-rgb: 0, 140, 149;
-	--primary-color-hover-grad: #00727A;
-	--primary-color-hover-grad-rgb: 0, 114, 122; 
-	--primary-color-darker: #00727A;
-	--primary-color-brighter: #0A9DA5;
-	--primary-color-more-brighter: #2AAAB1;
-	--primary-color-more-and-more-brighter: #4BB8BD;
-	--primary-color-the-brightest: #6AC5C9;
-	
-  }
+  --primary-color: #667744;
+  --primary-color-rgb: 102, 119, 68;
+  --primary-color-hover-grad: #536238;
+  --primary-color-hover-grad-rgb: 83, 98, 56;
+  --primary-color-darker: #536238;
+  --primary-color-brighter: #7D8D5D;
+  --primary-color-more-brighter: #A2AE89;
+  --primary-color-more-and-more-brighter: #BAC4A7;
+  --primary-color-the-brightest: #D4DBC7;
+}
 
 body {
     min-width: 0;
